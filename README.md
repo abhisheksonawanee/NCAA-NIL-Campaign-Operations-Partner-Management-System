@@ -55,15 +55,8 @@ Bi-weekly partner updates export to PPTX with campaign summary, deliverables sta
 
 ## Tests
 ```bash
-pytest
+python -m pytest
 ```
-
-## How this maps to adidas NCAA marketing responsibilities
-- **Campaign planning**: manage multi-university activations with clear timelines and budgets.
-- **Partner management**: maintain bi-weekly cadence updates and issue tracking.
-- **Operational execution**: track athlete deliverables, content approvals, and shipments.
-- **Vendor oversight**: monitor invoices, budget usage, and payment statuses.
-- **Reporting**: deliver a structured partner update deck for stakeholders.
 
 ## Docs
 See `docs/writeup.md` for the narrative and `docs/screenshots.md` for UI placeholders.
