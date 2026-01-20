@@ -1,0 +1,10 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+
+BASE_DIR = Path(__file__).resolve().parents[1]
+DATA_DIR = BASE_DIR / "data"
+EXPORTS_DIR = BASE_DIR / "exports"
+DB_PATH = DATA_DIR / "nil_ops.db"
+
